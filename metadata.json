@@ -1,0 +1,6 @@
+{
+  "name": "ATAK OTO ÖZEL SERVİS GAZİANTEP",
+  "description": "Gaziantep Şehitkamil Sanayi'de otogaz, oto elektrik, klima ve oto mekanik onarım hizmetleri. Randevu, konum teyidi ve müşteri değerlendirmeleri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
